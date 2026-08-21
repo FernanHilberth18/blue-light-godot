@@ -1,0 +1,30 @@
+key,es,en,fr,pt,it
+MENU_START,Iniciar,Start,Démarrer,Iniciar,Avvia
+MENU_OPTIONS,Opciones,Options,Options,Opções,Opzioni
+MENU_EXIT,Salir,Exit,Quitter,Sair,Esci
+LANGUAGE_LABEL,Idioma:,Language:,Langue:,Idioma:,Lingua:
+LEVEL_1,Nivel 1,Level 1,Niveau 1,Nível 1,Livello 1
+LEVEL_2,Nivel 2,Level 2,Niveau 2,Nível 2,Livello 2
+LEVEL_3,Nivel 3,Level 3,Niveau 3,Nível 3,Livello 3
+BACK_FROM_LEVELS,Atrás,Back,,,
+OPTIONS_VOLUME,Volumen,Volume,Volume,Volume,Volume
+OPTIONS_RESOLUTION,Resolución,Resolution,Résolution,Resolução,Risoluzione
+BACK_FROM_OPTIONS,Volver,Back,Retour,Voltar,Indietro
+OPCIONES,Opciones,Options,Options,Opções,Opzioni
+VOLUMEN,Volumen,Volume,Volume,Volume,Volume
+Pantalla_completa,Pantalla completa,Fullscreen,Plein écran,Tela cheia,Schermo intero
+Modo_ventana,Modo ventana,Windowed,Fenêtré,Modo janela,Finestra
+Minimizar,Minimizar,Minimize,Minimiser,Minimizar,Minimizza
+RESOLUCION,Resolución,Resolution,Résolution,Resolução,Risoluzione
+MENU_PAUSE,Reanudar,Resume,Reprendre,Retomar,Riprendi
+Español,Español,Spanish,Espagnol,Espanhol,Spagnolo
+English,Inglés,English,Anglais,Inglês,Inglese
+Francés,Francés,French,Français,Francês,Francese
+Portugués,Portugués,Portuguese,Portugais,Português,Portoghese
+Italiano,Italiano,Italian,Italien,Italiano,Italiano
+VICTORY_LABEL,¡Has ganado!,You Win!,Vous avez gagné!,Você venceu!,Hai vinto!
+DEATH_LABEL,¡Has muerto!,You Died!,Vous êtes mort!,Você morreu!,Sei morto!
+CREDI_BUTTON,Créditos,Credits,Crédits,Créditos,Crediti
+INFO_BUTTON,Información,Information,Information,Informação,Informazioni
+INFOTIT_LABEL,INFORMACIÓN DEL JUEGO,GAME INFORMATION,INFORMATION DU JEU,INFORMAÇÃO DO JOGO,INFORMAZIONI SUL GIOCO
+INFOTEXT_LABEL,Blue Light es un juego con enfoque terapéutico diseñado para un público entre los 10-15 años con el espectro autista. El jugador va a encaminarse en esta aventura por tres mundos o niveles distintos donde cada uno presenta distintos grados de dificultad. En los niveles se presentan puzzles distintos los cuales el jugador irá recolectando o reuniendo para lograr su objetivo al finalizar el nivel.,"Blue Light is a therapeutic-focused game designed for an audience between 10-15 years old with autism spectrum. The player will embark on this adventure through three different worlds or levels, each with varying degrees of difficulty. In each level, different puzzles appear which the player must collect or solve to achieve their goal at the end of the level.","Blue Light est un jeu à visée thérapeutique conçu pour un public âgé de 10 à 15 ans avec le spectre autistique. Le joueur partira dans cette aventure à travers trois mondes ou niveaux différents, chacun présentant des degrés de difficulté variés. Dans chaque niveau, différents puzzles apparaissent que le joueur devra collecter ou résoudre pour atteindre son objectif à la fin du niveau.","Blue Light é um jogo com foco terapêutico, projetado para um público entre 10-15 anos com espectro autista. O jogador irá embarcar nesta aventura por três mundos ou níveis diferentes, cada um com diferentes graus de dificuldade. Em cada nível, diferentes puzzles aparecem que o jogador deve coletar ou resolver para alcançar seu objetivo ao final do nível.","Blue Light è un gioco con un approccio terapeutico, progettato per un pubblico tra i 10 e i 15 anni con spettro autistico. Il giocatore intraprenderà questa avventura attraverso tre mondi o livelli diversi, ognuno con diversi gradi di difficoltà. In ogni livello appaiono enigmi diversi che il giocatore dovrà raccogliere o risolvere per raggiungere il suo obiettivo alla fine del livello."

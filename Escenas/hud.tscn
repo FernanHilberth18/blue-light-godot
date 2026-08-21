@@ -1,0 +1,179 @@
+[gd_scene load_steps=11 format=3 uid="uid://b8ondvk1kvwk1"]
+
+[ext_resource type="Script" uid="uid://ws0pdatrn2kc" path="res://Script/HUD.gd" id="1_v1vk6"]
+[ext_resource type="Texture2D" uid="uid://v3htu8ws62yj" path="res://IMAGEN/Coin_Gems/spr_coin_azu.png" id="2_5x6hg"]
+[ext_resource type="Texture2D" uid="uid://drqkf21s10i58" path="res://Rocky Roads/Rocky Roads/Objects/heart.png" id="3_5x6hg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4nel0"]
+bg_color = Color(0.283699, 0.694229, 0.447815, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2in0g"]
+atlas = ExtResource("2_5x6hg")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qd6er"]
+atlas = ExtResource("2_5x6hg")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hqa34"]
+atlas = ExtResource("2_5x6hg")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pwpan"]
+atlas = ExtResource("2_5x6hg")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_y7i4r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2in0g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qd6er")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hqa34")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pwpan")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v1vk6"]
+bg_color = Color(0.662745, 0.596078, 0.396078, 0.172549)
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_v1vk6")
+
+[node name="Panel" type="Panel" parent="."]
+offset_right = 128.0
+offset_bottom = 63.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_4nel0")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(30, 31)
+scale = Vector2(6.00568, 3.30311)
+sprite_frames = SubResource("SpriteFrames_y7i4r")
+autoplay = "default"
+
+[node name="Label" type="Label" parent="."]
+offset_left = 60.0
+offset_top = 1.0
+offset_right = 119.0
+offset_bottom = 56.0
+theme_override_font_sizes/font_size = 40
+text = ":"
+
+[node name="CoinsCollectedText" type="Label" parent="."]
+offset_left = 73.0
+offset_top = 4.0
+offset_right = 131.0
+offset_bottom = 59.0
+theme_override_font_sizes/font_size = 40
+text = "0"
+
+[node name="VICTORY_LABEL" type="Label" parent="." groups=["translatable"]]
+visible = false
+offset_left = 364.0
+offset_top = 251.0
+offset_right = 781.0
+offset_bottom = 306.0
+theme_override_colors/font_color = Color(1, 0.964706, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.917647, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_v1vk6")
+text = "¡Nivel completado!"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="LEVEL1_LABEL" type="Label" parent="." groups=["translatable"]]
+visible = false
+offset_left = 364.0
+offset_top = 251.0
+offset_right = 781.0
+offset_bottom = 306.0
+theme_override_colors/font_color = Color(1, 0.964706, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.917647, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_v1vk6")
+text = "Objetivo: Conseguir"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="LEVEL2_LABEL" type="Label" parent="." groups=["translatable"]]
+visible = false
+offset_left = 364.0
+offset_top = 251.0
+offset_right = 781.0
+offset_bottom = 306.0
+theme_override_colors/font_color = Color(1, 0.964706, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.917647, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_v1vk6")
+text = "¡Nivel completado!"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="LEVEL3_LABEL" type="Label" parent="." groups=["translatable"]]
+visible = false
+offset_left = 364.0
+offset_top = 251.0
+offset_right = 781.0
+offset_bottom = 306.0
+theme_override_colors/font_color = Color(1, 0.964706, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.917647, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_v1vk6")
+text = "¡Nivel completado!"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="DEATH_LABEL" type="Label" parent="." groups=["translatable"]]
+visible = false
+offset_left = 364.0
+offset_top = 251.0
+offset_right = 781.0
+offset_bottom = 306.0
+theme_override_colors/font_color = Color(1, 0.964706, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.917647, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_v1vk6")
+text = "¡Has muerto"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="Heart1" type="Sprite2D" parent="."]
+position = Vector2(153, 31)
+scale = Vector2(2.73958, 3.3125)
+texture = ExtResource("3_5x6hg")
+hframes = 3
+
+[node name="Heart2" type="Sprite2D" parent="."]
+position = Vector2(191, 31)
+scale = Vector2(2.73958, 3.3125)
+texture = ExtResource("3_5x6hg")
+hframes = 3
+
+[node name="Heart3" type="Sprite2D" parent="."]
+position = Vector2(230, 31)
+scale = Vector2(2.73958, 3.3125)
+texture = ExtResource("3_5x6hg")
+hframes = 3

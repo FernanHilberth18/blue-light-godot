@@ -1,0 +1,154 @@
+[gd_scene load_steps=6 format=3 uid="uid://bva0o8rufjnbk"]
+
+[ext_resource type="Script" uid="uid://dwj3cl8rd1nlt" path="res://Script/opciones_1.gd" id="1_k6osm"]
+[ext_resource type="Texture2D" uid="uid://djunsbval1ewy" path="res://IMAGEN/FONDO.png" id="2_k6osm"]
+[ext_resource type="FontFile" uid="uid://c53kogtyjwsss" path="res://Rocky Roads/fonts/PixelOperator8-Bold.ttf" id="3_yg1kv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gn0wl"]
+bg_color = Color(0.243137, 0.658824, 0.866667, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_10odv"]
+bg_color = Color(0.211765, 0.666667, 0.890196, 1)
+
+[node name="Opciones1" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_k6osm")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.226457, 0.76135, 0.68704, 1)
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_k6osm")
+expand_mode = 1
+
+[node name="OPCIONES" type="Label" parent="." groups=["translatable"]]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -152.0
+offset_top = -135.0
+offset_right = 158.0
+offset_bottom = -80.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_yg1kv")
+theme_override_font_sizes/font_size = 40
+text = "OPCIONES"
+
+[node name="VOLUMEN" type="Label" parent="." groups=["translatable"]]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -132.0
+offset_top = -62.0
+offset_right = 153.0
+offset_bottom = -7.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_yg1kv")
+theme_override_font_sizes/font_size = 40
+text = "VOLUMEN"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -147.0
+offset_top = 29.0
+offset_right = 162.0
+offset_bottom = 92.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 20
+
+[node name="Button" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_gn0wl")
+text = "0"
+
+[node name="Button2" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_gn0wl")
+text = "25"
+
+[node name="Button3" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_gn0wl")
+text = "50"
+
+[node name="Button4" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_gn0wl")
+text = "75"
+
+[node name="Button5" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_gn0wl")
+text = "100
+"
+
+[node name="BACK_FROM_OPTIONS" type="Button" parent="." groups=["translatable"]]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -71.0
+offset_top = 142.0
+offset_right = 86.0
+offset_bottom = 197.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_10odv")
+text = "ATRÁS"
+
+[connection signal="pressed" from="HBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="HBoxContainer/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="HBoxContainer/Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="HBoxContainer/Button5" to="." method="_on_button_5_pressed"]
+[connection signal="pressed" from="BACK_FROM_OPTIONS" to="." method="_on_back_from_options_pressed"]

@@ -1,0 +1,75 @@
+[gd_scene load_steps=11 format=3 uid="uid://bvcv2pb7i4dwu"]
+
+[ext_resource type="Texture2D" uid="uid://b4knjpe1l74np" path="res://Rocky Roads/Rocky Roads/Backgrounds/Bosque.png" id="1_sffrd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nfsuj"]
+atlas = ExtResource("1_sffrd")
+region = Rect2(0, 0, 1300, 800)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y60vq"]
+atlas = ExtResource("1_sffrd")
+region = Rect2(1300, 0, 1300, 800)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dy4n7"]
+atlas = ExtResource("1_sffrd")
+region = Rect2(2600, 0, 1300, 800)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5nn6b"]
+atlas = ExtResource("1_sffrd")
+region = Rect2(3900, 0, 1300, 800)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4exhg"]
+atlas = ExtResource("1_sffrd")
+region = Rect2(5200, 0, 1300, 800)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wrvfx"]
+atlas = ExtResource("1_sffrd")
+region = Rect2(0, 800, 1300, 800)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fsvxg"]
+atlas = ExtResource("1_sffrd")
+region = Rect2(1300, 800, 1300, 800)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jt88b"]
+atlas = ExtResource("1_sffrd")
+region = Rect2(2600, 800, 1300, 800)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lpifq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nfsuj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y60vq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dy4n7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5nn6b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4exhg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wrvfx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fsvxg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jt88b")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 7.0
+}]
+
+[node name="Bosque" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_lpifq")
+animation = &"walk"
+autoplay = "walk"
+frame_progress = 0.828563

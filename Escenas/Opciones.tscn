@@ -1,0 +1,81 @@
+[gd_scene load_steps=6 format=3 uid="uid://cn2g7470he03d"]
+
+[ext_resource type="Script" uid="uid://bmdlqkq0g856" path="res://Script/opciones.gd" id="1_30ptr"]
+[ext_resource type="Texture2D" uid="uid://djunsbval1ewy" path="res://IMAGEN/FONDO.png" id="2_30ptr"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_viv6a"]
+bg_color = Color(0.211765, 0.666667, 0.890196, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4shiy"]
+bg_color = Color(0.243137, 0.635294, 0.819608, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a6bpi"]
+bg_color = Color(0.211765, 0.666667, 0.890196, 1)
+
+[node name="Opciones" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_30ptr")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.226457, 0.76135, 0.68704, 1)
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_30ptr")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -212.0
+offset_top = -41.0
+offset_right = 242.0
+offset_bottom = 205.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="OPTIONS_VOLUME" type="Button" parent="VBoxContainer" groups=["translatable"]]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_viv6a")
+text = "VOLUMEN"
+
+[node name="OPTIONS_RESOLUTION" type="Button" parent="VBoxContainer" groups=["translatable"]]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_4shiy")
+text = "RESOLUCIÓN"
+
+[node name="BACK_FROM_OPTIONS" type="Button" parent="VBoxContainer" groups=["translatable"]]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_a6bpi")
+text = "ATRÁS"
+
+[connection signal="pressed" from="VBoxContainer/OPTIONS_VOLUME" to="." method="_on_options_volume_pressed"]
+[connection signal="pressed" from="VBoxContainer/OPTIONS_VOLUME" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/OPTIONS_RESOLUTION" to="." method="_on_options_resolution_pressed"]
+[connection signal="pressed" from="VBoxContainer/OPTIONS_RESOLUTION" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="VBoxContainer/BACK_FROM_OPTIONS" to="." method="_on_back_from_options_pressed"]

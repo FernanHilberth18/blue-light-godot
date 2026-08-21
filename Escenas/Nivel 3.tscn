@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://b68jyv1ulxdq6"]
+
+[ext_resource type="PackedScene" uid="uid://kaumw3quo7o2" path="res://Escenas/nivel_3.tscn" id="1_83dv6"]
+[ext_resource type="PackedScene" uid="uid://yyvd1cxcaqk0" path="res://Escenas/Blue.tscn" id="2_e4flu"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Nivel3" parent="." instance=ExtResource("1_83dv6")]
+scale = Vector2(0.169228, 0.261783)
+
+[node name="Player2" parent="." instance=ExtResource("2_e4flu")]
+position = Vector2(193, -446)
+scale = Vector2(1.48248, 1.03478)
+
+[node name="Camera2D" type="Camera2D" parent="Player2"]
+position = Vector2(145.053, -120.207)
+scale = Vector2(1.30678, 1.66953)

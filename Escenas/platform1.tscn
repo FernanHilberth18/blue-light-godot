@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://fxlgd2xx87dh"]
+
+[ext_resource type="Texture2D" uid="uid://b2mr4mfcepq4y" path="res://Rocky Roads/Rocky Roads/Tilesets/tileset_forest.png" id="1_cbesb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13ihi"]
+size = Vector2(48, 14)
+
+[node name="Platform1" type="AnimatableBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_cbesb")
+region_enabled = true
+region_rect = Rect2(127.945, 47.9993, 48.3767, 14.5941)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_13ihi")
+one_way_collision = true

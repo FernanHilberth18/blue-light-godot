@@ -1,0 +1,183 @@
+[gd_scene load_steps=12 format=3 uid="uid://dlrp4y6rxb1tc"]
+
+[ext_resource type="Texture2D" uid="uid://djunsbval1ewy" path="res://IMAGEN/FONDO.png" id="1_8vban"]
+[ext_resource type="Script" uid="uid://uo55noh4oakp" path="res://Script/creditos.gd" id="1_qc7s2"]
+[ext_resource type="Texture2D" uid="uid://b7doi2a214ab3" path="res://IMAGEN/artista.png" id="3_iyocs"]
+[ext_resource type="Texture2D" uid="uid://l2tot6lk8ptq" path="res://IMAGEN/control.png" id="4_egwu3"]
+[ext_resource type="Texture2D" uid="uid://c2cxe8ytf4foa" path="res://IMAGEN/diseñador.png" id="5_vlkcj"]
+[ext_resource type="Texture2D" uid="uid://dwddhd27v8oe7" path="res://IMAGEN/marketing.png" id="6_6g3n3"]
+[ext_resource type="Texture2D" uid="uid://2v11vj7nf78u" path="res://IMAGEN/productor.png" id="7_wkyp7"]
+[ext_resource type="Texture2D" uid="uid://3afx36wobjpi" path="res://IMAGEN/programador.png" id="8_q3w6d"]
+[ext_resource type="Texture2D" uid="uid://c1rpb4dudloea" path="res://IMAGEN/sonidista.png" id="9_tfhgv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8vban"]
+bg_color = Color(0.517647, 0.772549, 0.996078, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l2t6h"]
+bg_color = Color(0.517647, 0.772549, 0.996078, 1)
+
+[node name="CREDITOS" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qc7s2")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_8vban")
+expand_mode = 1
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.529412, 0.517647, 0.843137, 0.498039)
+
+[node name="CREDI_BUTTON" type="Label" parent="." groups=["translatable"]]
+layout_mode = 0
+offset_left = 476.0
+offset_top = 146.0
+offset_right = 667.0
+offset_bottom = 201.0
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8vban")
+text = "CRÉDITOS"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Info" type="Label" parent="." groups=["translatable"]]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -196.0
+offset_top = 154.0
+offset_right = 187.0
+offset_bottom = 477.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="BACK_FROM_OPTIONS" type="Button" parent="VBoxContainer" groups=["translatable"]]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_l2t6h")
+text = "ATRÁS"
+
+[node name="Artista" type="Sprite2D" parent="."]
+position = Vector2(90, 318)
+scale = Vector2(0.0691528, 0.0655518)
+texture = ExtResource("3_iyocs")
+
+[node name="Control" type="Sprite2D" parent="."]
+position = Vector2(246, 318)
+scale = Vector2(0.069, 0.069)
+texture = ExtResource("4_egwu3")
+
+[node name="Diseñador" type="Sprite2D" parent="."]
+position = Vector2(403, 317)
+scale = Vector2(0.069, 0.069)
+texture = ExtResource("5_vlkcj")
+
+[node name="Marketing" type="Sprite2D" parent="."]
+position = Vector2(566, 317)
+scale = Vector2(0.069, 0.069)
+texture = ExtResource("6_6g3n3")
+
+[node name="Productor" type="Sprite2D" parent="."]
+position = Vector2(732, 319)
+scale = Vector2(0.069, 0.069)
+texture = ExtResource("7_wkyp7")
+
+[node name="Programador" type="Sprite2D" parent="."]
+position = Vector2(893, 320)
+scale = Vector2(0.069, 0.069)
+texture = ExtResource("8_q3w6d")
+
+[node name="Sonidista" type="Sprite2D" parent="."]
+position = Vector2(1051, 318)
+scale = Vector2(0.069, 0.069)
+texture = ExtResource("9_tfhgv")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 399.0
+offset_right = 166.0
+offset_bottom = 448.0
+theme_override_colors/font_color = Color(0, 0.0117449, 0.287704, 1)
+text = "Emanuel Gonzáles"
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 195.0
+offset_top = 398.0
+offset_right = 337.0
+offset_bottom = 447.0
+theme_override_colors/font_color = Color(0, 0.0117449, 0.287704, 1)
+text = "Orlando Vega"
+
+[node name="Label3" type="Label" parent="."]
+layout_mode = 0
+offset_left = 327.0
+offset_top = 397.0
+offset_right = 482.0
+offset_bottom = 446.0
+theme_override_colors/font_color = Color(0, 0.0117449, 0.287704, 1)
+text = "Gulliermo Villalobos"
+
+[node name="Label4" type="Label" parent="."]
+layout_mode = 0
+offset_left = 498.0
+offset_top = 394.0
+offset_right = 653.0
+offset_bottom = 443.0
+theme_override_colors/font_color = Color(0, 0.0117449, 0.287704, 1)
+text = "Fernando Hilberth"
+
+[node name="Label5" type="Label" parent="."]
+layout_mode = 0
+offset_left = 675.0
+offset_top = 394.0
+offset_right = 830.0
+offset_bottom = 443.0
+theme_override_colors/font_color = Color(0, 0.0117449, 0.287704, 1)
+text = "Anthony Torres"
+
+[node name="Label6" type="Label" parent="."]
+layout_mode = 0
+offset_left = 839.0
+offset_top = 396.0
+offset_right = 994.0
+offset_bottom = 445.0
+theme_override_colors/font_color = Color(0, 0.0117449, 0.287704, 1)
+text = "Luz Mendieta"
+
+[node name="Label7" type="Label" parent="."]
+layout_mode = 0
+offset_left = 1002.0
+offset_top = 397.0
+offset_right = 1157.0
+offset_bottom = 446.0
+theme_override_colors/font_color = Color(0, 0.0117449, 0.287704, 1)
+text = "Keila Pereira"
+
+[connection signal="pressed" from="VBoxContainer/BACK_FROM_OPTIONS" to="." method="_on_back_from_options_pressed"]

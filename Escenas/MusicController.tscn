@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://4oo4d5e1f2f1"]
+
+[ext_resource type="Script" uid="uid://320e78poeqqh" path="res://Script/music_controller.gd" id="1_h8euh"]
+[ext_resource type="AudioStream" path="res://Musica/POL-spinning-gears-short.wav" id="2_fnuwe"]
+
+[node name="MusicController" type="Node"]
+process_mode = 3
+script = ExtResource("1_h8euh")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_fnuwe")

@@ -1,0 +1,66 @@
+[gd_scene load_steps=2 format=3 uid="uid://oecvb1uexbw"]
+
+[ext_resource type="Script" uid="uid://bu8uiby2d0nbx" path="res://Script/menú_pausa.gd" id="1_vamd0"]
+
+[node name="Menú de Pausa" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_vamd0")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+top_level = true
+custom_minimum_size = Vector2(300, 200)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="MENU_PAUSE" type="Button" parent="VBoxContainer" groups=["translatable"]]
+process_mode = 3
+layout_mode = 2
+text = "Reanudar"
+
+[node name="MENU_OPTIONS" type="Button" parent="VBoxContainer" groups=["translatable"]]
+process_mode = 3
+layout_mode = 2
+text = "Opciones"
+
+[node name="MENU_EXIT" type="Button" parent="VBoxContainer" groups=["translatable"]]
+process_mode = 3
+layout_mode = 2
+text = "Salir"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 31.0
+offset_top = 14.0
+offset_right = -996.0
+offset_bottom = -514.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+
+[node name="LANGUAGE_LABEL" type="Label" parent="HBoxContainer" groups=["translatable"]]
+process_mode = 3
+layout_mode = 2
+text = "Idioma:"
+
+[node name="OptionButton" type="OptionButton" parent="HBoxContainer" groups=["translatable"]]
+process_mode = 3
+layout_mode = 2
+size_flags_horizontal = 4
+
+[connection signal="pressed" from="VBoxContainer/MENU_PAUSE" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="VBoxContainer/MENU_OPTIONS" to="." method="_on_menu_options_pressed"]
+[connection signal="pressed" from="VBoxContainer/MENU_EXIT" to="." method="_on_exit_pressed"]

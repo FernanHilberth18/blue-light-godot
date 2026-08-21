@@ -1,0 +1,130 @@
+[gd_scene load_steps=8 format=3 uid="uid://ch6ggr3v176uy"]
+
+[ext_resource type="Script" uid="uid://7nyq7whktfy3" path="res://Script/menú_del_juego.gd" id="1_d08kx"]
+[ext_resource type="Texture2D" uid="uid://djunsbval1ewy" path="res://IMAGEN/FONDO.png" id="2_stmcr"]
+[ext_resource type="FontFile" uid="uid://c53kogtyjwsss" path="res://Rocky Roads/fonts/PixelOperator8-Bold.ttf" id="3_r4v0w"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_viv6a"]
+bg_color = Color(0.211765, 0.666667, 0.890196, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4shiy"]
+bg_color = Color(0.243137, 0.635294, 0.819608, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a6bpi"]
+bg_color = Color(0.211765, 0.666667, 0.890196, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_stmcr"]
+bg_color = Color(0.211765, 0.666667, 0.890196, 1)
+border_width_left = 25
+border_width_right = 20
+border_color = Color(0.211765, 0.666667, 0.890196, 1)
+
+[node name="Menú del juego" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_d08kx")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.226457, 0.76135, 0.68704, 1)
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_stmcr")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -227.0
+offset_top = -123.0
+offset_right = 227.0
+offset_bottom = 123.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="MENU_START" type="Button" parent="VBoxContainer" groups=["translatable"]]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_viv6a")
+text = "JUGAR"
+
+[node name="MENU_OPTIONS" type="Button" parent="VBoxContainer" groups=["translatable"]]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_4shiy")
+text = "OPCIONES"
+
+[node name="MENU_EXIT" type="Button" parent="VBoxContainer" groups=["translatable"]]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_a6bpi")
+text = "SALIR"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 40.0
+offset_right = 284.0
+offset_bottom = 100.0
+
+[node name="LANGUAGE_LABEL" type="Label" parent="HBoxContainer" groups=["translatable"]]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_r4v0w")
+
+[node name="OptionButton" type="OptionButton" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="CREDI_BUTTON" type="Button" parent="." groups=["translatable"]]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 466.0
+offset_right = 263.0
+offset_bottom = 521.0
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_stmcr")
+text = "CRÉDITOS"
+
+[node name="INFO_BUTTON" type="Button" parent="." groups=["translatable"]]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -325.0
+offset_top = -178.0
+offset_right = -39.0
+offset_bottom = -123.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_stmcr")
+text = "INFORMACIÓN"
+
+[connection signal="pressed" from="VBoxContainer/MENU_START" to="." method="_on_menu_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/MENU_OPTIONS" to="." method="_on_menu_options_pressed"]
+[connection signal="pressed" from="VBoxContainer/MENU_EXIT" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="CREDI_BUTTON" to="." method="_on_credi_button_pressed"]
+[connection signal="pressed" from="INFO_BUTTON" to="." method="_on_info_button_pressed"]

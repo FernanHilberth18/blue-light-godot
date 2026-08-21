@@ -1,0 +1,16 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+*.import
+
+# Exportaciones y archivos temporales
+build/
+exports/
+*.tmp
+*.bak
+*.old
+
+# Metadatos de macOS
+__MACOSX/
+.DS_Store
+._*

@@ -1,0 +1,88 @@
+[gd_scene load_steps=6 format=3 uid="uid://xnvwv4stu2tj"]
+
+[ext_resource type="Script" uid="uid://c31ix04y50faa" path="res://Script/niveles.gd" id="1_0fpl7"]
+[ext_resource type="Texture2D" uid="uid://be2qa0jj4poxn" path="res://IMAGEN/Fondo Niveles.png" id="2_0fpl7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_viv6a"]
+bg_color = Color(0.211765, 0.666667, 0.890196, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4shiy"]
+bg_color = Color(0.243137, 0.635294, 0.819608, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a6bpi"]
+bg_color = Color(0.211765, 0.666667, 0.890196, 1)
+
+[node name="Niveles" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0fpl7")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.226457, 0.76135, 0.68704, 1)
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_0fpl7")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -221.0
+offset_top = -121.0
+offset_right = 233.0
+offset_bottom = 125.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="LEVEL_1" type="Button" parent="VBoxContainer" groups=["translatable"]]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_viv6a")
+text = "NIVEL 1"
+
+[node name="LEVEL_2" type="Button" parent="VBoxContainer" groups=["translatable"]]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_4shiy")
+text = "NIVEL 2"
+
+[node name="LEVEL_3" type="Button" parent="VBoxContainer" groups=["translatable"]]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_a6bpi")
+text = "NIVEL 3
+"
+
+[node name="BACK_FROM_LEVELS" type="Button" parent="VBoxContainer" groups=["translatable"]]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_a6bpi")
+text = "ATRÁS
+"
+
+[connection signal="pressed" from="VBoxContainer/LEVEL_1" to="." method="_on_level_1_pressed"]
+[connection signal="pressed" from="VBoxContainer/LEVEL_2" to="." method="_on_level_2_pressed"]
+[connection signal="pressed" from="VBoxContainer/LEVEL_3" to="." method="_on_level_3_pressed"]
+[connection signal="pressed" from="VBoxContainer/BACK_FROM_LEVELS" to="." method="_on_back_from_levels_pressed"]
